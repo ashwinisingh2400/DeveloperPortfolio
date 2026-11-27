@@ -1,0 +1,47 @@
+$ ls -la ~
+total 96
+drwxr-x--- 14 ashwinisingh2400 ashwinisingh2400  4096 Nov 27 10:32 .
+drwxr-xr-x  4 root             root              4096 Oct  3 18:10 ..
+-rw-------  1 ashwinisingh2400 ashwinisingh2400 12785 Nov 27 10:40 .bash_history
+-rw-r--r--  1 ashwinisingh2400 ashwinisingh2400   220 Mar 31  2024 .bash_logout
+-rw-r--r--  1 ashwinisingh2400 ashwinisingh2400  3809 Sep 30 01:40 .bashrc
+drwxr-xr-x  4 ashwinisingh2400 ashwinisingh2400  4096 Oct  3 18:10 .cache
+drwx------  5 ashwinisingh2400 ashwinisingh2400  4096 Oct  3 19:45 .codeoss
+drwxr-xr-x  5 ashwinisingh2400 ashwinisingh2400  4096 Oct 25 17:31 .config
+drwxrwxr-x  2 ashwinisingh2400 ashwinisingh2400  4096 Oct  9 17:55 cse103_backups
+drwxrwxr-x  4 ashwinisingh2400 ashwinisingh2400  4096 Nov 10 16:00 cse103_lab
+drwxrwxr-x  5 ashwinisingh2400 ashwinisingh2400  4096 Oct  3 19:57 Desktop
+drwxrwxr-x  8 ashwinisingh2400 ashwinisingh2400  4096 Nov 27 10:40 DeveloperPortfolio
+drwxrwxr-x  2 ashwinisingh2400 ashwinisingh2400  4096 Oct  3 18:10 .docker
+drwxrwxr-x  7 ashwinisingh2400 ashwinisingh2400  4096 Oct  9 17:56 Downloads
+drwxrwxr-x  9 ashwinisingh2400 ashwinisingh2400  4096 Nov 27 10:31 .gemini
+-rw-rw-r--  1 ashwinisingh2400 ashwinisingh2400   100 Nov 10 16:00 .gitconfig
+-rw-------  1 ashwinisingh2400 ashwinisingh2400    20 Nov 11 19:19 .lesshst
+-rw-rw-r--  1 ashwinisingh2400 ashwinisingh2400     0 Nov 10 17:36 main
+drwxrwxr-x  3 ashwinisingh2400 ashwinisingh2400  4096 Oct  3 18:11 .npm
+-rw-r--r--  1 ashwinisingh2400 ashwinisingh2400   807 Mar 31  2024 .profile
+-rwxr-xr-x  1 ashwinisingh2400 ashwinisingh2400   913 Nov 27 10:31 README-cloudshell.txt
+-rw-r--r--  1 ashwinisingh2400 ashwinisingh2400     0 Oct  3 18:10 .sudo_as_admin_successful
+drwxr-xr-x  3 ashwinisingh2400 ashwinisingh2400  4096 Oct  3 19:41 .vscode
+$ ps aux | head -10
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0   4336  3192 ?        Ss   10:31   0:00 /bin/bash /google/scripts/onrun.sh sleep infinity
+syslog         8  0.0  0.0 222156  3788 ?        Ssl  10:31   0:00 /usr/sbin/rsyslogd
+root          24  0.0  0.3  38816 27800 ?        S    10:31   0:00 /usr/bin/python /usr/bin/supervisord -n -c /google/devshell/supervisord.conf --pidfile=/var/run/supervisor.pid --logfile=/var/log/supervisord.log
+root          25  0.0  0.0   6212  2668 ?        S    10:31   0:00 logger -t supervisord
+root          73  0.0  0.0  12036  4064 ?        S<s  10:31   0:00 sshd: /usr/sbin/sshd -p 22 -o AuthorizedKeysFile=/etc/ssh/keys/authorized_keys [listener] 0 of 10-60 startups
+root          77  0.0  0.0  12032  3996 ?        S<s  10:31   0:00 sshd: /usr/sbin/sshd -f /etc/ssh/sshd_config_2222 [listener] 0 of 10-100 startups
+root         526  0.0  1.0 2028316 88884 ?       Sl   10:31   0:00 /usr/bin/dockerd -p /var/run/docker.pid --mtu=1460 --registry-mirror=https://asia-mirror.gcr.io
+root         659  0.0  0.1 1268904 14028 ?       Sl   10:31   0:00 /google/devshell/editor/proxy/editor-proxy -static-content-dir=/google/devshell/editor/code-oss-for-cloud-shell/static-content -etag-file=/google/devshell/editor/proxy/code-oss-for-cloud-shell-etags.txt -editor-dir=/google/devshell/editor/code-oss-for-cloud-shell
+root         660  0.0  0.0  16344  6612 ?        S    10:31   0:00 sudo /google/devshell/tmux-agent
+$ df -h
+Filesystem                         Size  Used Avail Use% Mounted on
+overlay                            119G  109G   10G  92% /
+tmpfs                               64M     0   64M   0% /dev
+/dev/sda1                          119G  109G   10G  92% /root
+/dev/disk/by-id/google-home-part1  4.8G  404M  4.2G   9% /home
+shm                                 64M     0   64M   0% /dev/shm
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       1.8Gi       4.2Gi       1.1Mi       1.9Gi       5.9Gi
+Swap:             0B          0B          0B
