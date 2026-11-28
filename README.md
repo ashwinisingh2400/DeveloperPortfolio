@@ -26,7 +26,7 @@ My resume, learning roadmap, and portfolio materials are in [Portfolio](Portfoli
 
 Supporting screenshots are in [Screenshots](Screenshots/).
 
-https://ashwinisingh2400.github.io/developer-portfolio
+portfolio website: https://ashwinisingh2400.github.io/developer-portfolio
 
 ## Profiles
 
